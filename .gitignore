@@ -1,0 +1,35 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# IDE / local tools
+.vscode/
+.idea/
+.claude/
+.mcp.json
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Logs / runtime
+*.log
+
+# Build artifacts
+build/
+dist/
+
+# Large local assets
+Vedios/
